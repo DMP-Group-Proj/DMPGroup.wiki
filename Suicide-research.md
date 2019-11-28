@@ -1,4 +1,4 @@
-**_Loki Stewart_**
+**_By Loki Stewart_**
 
 
 Overthinking can lead to various situations building up in a persons mind, which could lead to a dark path. 
