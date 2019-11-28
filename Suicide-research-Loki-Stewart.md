@@ -1,3 +1,6 @@
+**_Loki Stewart_**
+
+
 Overthinking can lead to various situations building up in a persons mind, which could lead to a dark path. 
 
 https://www.successconsciousness.com/blog/inner-peace/what-is-overthinking-and-how-to-overcome-it/ 
