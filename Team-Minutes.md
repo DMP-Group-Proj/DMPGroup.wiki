@@ -28,7 +28,7 @@ All members were present
 ## Matters current meeting
 The members decided on the roles we would be taking and the way we would do the suicide story. It would be in the form of an interactive narrative using videos and unity. A website would also be used as another form of interaction for the user. The members assigned themselves roles amongst the three roles that were available. These are the primary roles that the members took  Ana, Irshad took responsibility of the artistic team, Loki and Isaac took the engineer/developer team and Michael would take the designing team but would have help from both the artist when required.
 
-Venue for next meeting:
+## Venue for next meeting:
 Pre visualisation should be thought of more and a Gantt chart should be made, dates solidified and the project should start to come together.
 
 # Minutes for 18/10/2019
@@ -68,4 +68,29 @@ Apologies from Michael and Irshad for not being present
 The members who were present at this meeting were taught about applications like Marvel and using Adobe Illustrate. These prototype tools could be used for the website side of the project as the group had the idea to create a website to supplement the videos that will be created; the idea being that after the videos are done, the website will come up and tell the user more about suicide prevention and other relevant information.
 
 ## Venue for next meeting
-Create prototypes/wire-frames for websites and 
+Create prototypes/wire-frames for websites and have alternative prototypes for the websites.
+
+# Minutes for 15/11/2019
+## Who was present
+All members were present.
+
+## Apologies
+No apologies to be made from any members.
+
+## Matters of current meeting
+In this meeting, it was suggested by Irshad that we should find a way to make the branching narrative more obvious and explored. He suggested Ana, Loki and Isaac to create three narrative branches for the suicide project. The Victim, who’s name is James, would have these three ending. James commits, James survives an attempt but is paralysed and James is saved entirely. Ana took the paralysed option, Loki took the suicide option and Isaac took the good ending. Michael was asked to add on to what has been done.
+
+## Venue for next meeting
+All work should start to be pulled together and heuristic evaluations should be considered with the work being done.
+
+# Minutes for 22/11/2019
+## Who was present
+The members present were Isaac, Loki and Irshad
+
+## Apologies
+Apologies for Michael and Ana not being able to attend.
+
+## Minutes of Current meeting
+In this meeting, the branching narratives were finished and our pre production tasks were scrutinized. Concept arts would also be discussed and utilized for later use. These tasks would be undertaken by Irshad and would be drawn.
+
+
