@@ -1,11 +1,10 @@
 **_Irshad Razzaq Shafi St.Hilaire_**
-
-## Characters:
+### Characters:
 James (Placeholder for suicidal ch)
 PLAYER
 (Discussing characters and decided storyline)
 
-## Summary:
+### Summary:
 
 20/01/20XX
 
@@ -15,7 +14,7 @@ Overcome with grief **PLAYER** falls to his knees, covering his mouth as if he�
 
 Then he wakes up, eyes wide and exasperated, he looks around his room for a moment before snatching up his phone, he stared hard at the time and date; “ 8:45 AM 10/01/20XX.” He’s dumbfounded, what could that dream possibly have ever meant? 
 
-## Key Ticks:
+### Key Ticks:
 * Text saying “Goodbye and thank you…”
 * Searches for James
 * Finds James dead among the people gathered around
