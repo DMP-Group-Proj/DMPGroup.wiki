@@ -1,0 +1,71 @@
+**_By Isaac Serunkuma_**
+
+# Minutes for 27/09/3019
+## The team is formed
+In the first week of this digital media project, the group was formed. The group consisted of Isaac, Ana, Irshad, Loki and Michael.
+
+## Matters of current meeting
+In this meeting the team were trying to figure out what the projects focus should be. Ana raised the point that it should be a serious project global warming or a project like this. The rest of the group members were not entirely sure about this idea. They were discussing about how this idea would be implemented. 
+
+## Venue for next meeting
+At this moment the members decided to keep the idea in mind, since it was a viable idea, but allowed a week to contemplate on these ideas. 
+
+# Minutes for 4/10/2019
+
+## Who was present
+All members were present
+
+## Matters of current meeting
+In this meeting, the global warming idea was talked about again and more ideas about how it could be implemented in a multimedia setting. The idea was good but Irshad and Michael suggested that a suicide idea would be better with an actual idea about how to implement such an idea. It would be filmed and have a multiple choice option and a branching narrative that can finish in a variety of ways. Both ideas were developed at this point but the group gravitated to the suicide idea. This idea had more promise and more weight to it and could be executed better. We used the Disney technique to determine which idea to use
+
+## Venue for next meeting
+In the next meeting more ideas would be suggested in how to make the idea better.
+
+# 11/10/2019
+## Members present
+All members were present
+
+## Matters current meeting
+The members decided on the roles we would be taking and the way we would do the suicide story. It would be in the form of an interactive narrative using videos and unity. A website would also be used as another form of interaction for the user. The members assigned themselves roles amongst the three roles that were available. These are the primary roles that the members took  Ana, Irshad took responsibility of the artistic team, Loki and Isaac took the engineer/developer team and Michael would take the designing team but would have help from both the artist when required.
+
+Venue for next meeting:
+Pre visualisation should be thought of more and a Gantt chart should be made, dates solidified and the project should start to come together.
+
+# Minutes for 18/10/2019
+## Who was present
+The digital media group project was held on this day. The members present were: Isaac, Irshad, Anna and Loki. 
+
+## Apologies
+Apologies from Michael for not being present, Loki for not fully understanding what to do for his research. However, these things were resolved and now both parties have a clear vision of what to do.
+
+## Matters of current meeting
+We discussed what pre-production tasks to assign to each other, what dates each bit of work is expected to be finished by and other ways we can enhance the experience. The idea of VR was introduced and a special type of camera talked about. This idea was good however more has to be talked about and investigated before implementation. The conceptualisation tasks were issued this week. They were mainly storyboards, research, artefact summary and script. These were the main tasks given out to the group.
+
+## Venue for next meeting
+For the next meeting, conceptualisation should be almost done. More planning should be done and finalising the main idea.
+
+# Minutes for 25/10/2109
+## Members present
+The members present were: Isaac, Irshad, Anna and Loki. 
+
+## Apologies
+Apologies for Michael not being able to attend
+
+## Matters of current meeting
+This week, the group focused on what is required of our product. We did a Moscow chart. This chart essentially details the tasks and what must be done, should be done, could be done and will not be done. A large majority of the tasks were a must be with only a few being should, could or will not. A storyboard was also devised of the starting screen for our interactive narrative. This was used in conjunction with the moscow to demonstrate to ourselves what was necessary in our interactive narrative. Doing the storyboard also helped us update our Gantt Chart.
+
+## Venue for next meeting
+For the next meeting, conceptualisation should be completed and more writing tasks will be given out. The main idea is now clear, it is all about putting it into action
+
+# Minutes for 1/11/2019
+## Members present
+The members present were Loki, Isaac and Ana
+
+## Apologies
+Apologies from Michael and Irshad for not being present
+
+## Matters of current meeting
+The members who were present at this meeting were taught about applications like Marvel and using Adobe Illustrate. These prototype tools could be used for the website side of the project as the group had the idea to create a website to supplement the videos that will be created; the idea being that after the videos are done, the website will come up and tell the user more about suicide prevention and other relevant information.
+
+## Venue for next meeting
+Create prototypes/wire-frames for websites and 
