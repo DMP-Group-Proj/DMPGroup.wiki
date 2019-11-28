@@ -1,4 +1,4 @@
-**`Isaac Serunkuma`**
+**`By Isaac Serunkuma`**
 
 Artifact Summary
 This arterfact will be covering our group project video and unity project about suicide. The The suicide victim takes their own life and then the player will go back in time and will be given the chance to change events that lead up to the death. This is where the unity aspect will come in. The player will have the possibility to save the victim through choices in the unity game. The choices they will make will impact the story heavily. This is more of an interactive narrative. Finally, this will have a website linked at the end to detail help for 
