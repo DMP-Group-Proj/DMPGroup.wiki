@@ -1,4 +1,4 @@
-**_Irshad Razzaq Shafi St.Hilaire_**
+**_By Irshad Razzaq Shafi St.Hilaire_**
 ### Characters:
 James (Placeholder for suicidal ch)
 PLAYER
