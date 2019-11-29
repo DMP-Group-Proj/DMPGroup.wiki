@@ -75,7 +75,7 @@ Create prototypes/wire-frames for websites and have alternative prototypes for t
 All members were present.
 
 ## Apologies
-No apologies to be made from any members.
+No apologies to be made from any members. At this point, the prototypes were not fully completed yet. Some ideas were a bit confused. In this week it was clarified and work was then continued.
 
 ## Matters of current meeting
 In this meeting, it was suggested by Irshad that we should find a way to make the branching narrative more obvious and explored. He suggested Ana, Loki and Isaac to create three narrative branches for the suicide project. The Victim, who’s name is James, would have these three ending. James commits, James survives an attempt but is paralysed and James is saved entirely. Ana took the paralysed option, Loki took the suicide option and Isaac took the good ending. Michael was asked to add on to what has been done.
@@ -91,6 +91,8 @@ The members present were Isaac, Loki and Irshad
 Apologies for Michael and Ana not being able to attend.
 
 ## Minutes of Current meeting
-In this meeting, the branching narratives were finished and our pre production tasks were scrutinized. Concept arts would also be discussed and utilized for later use. These tasks would be undertaken by Irshad and would be drawn.
+In this meeting, the branching narratives were finished and our pre-production tasks were scrutinised. Concept arts would also be discussed and utilised for later use. These tasks would be undertaken by Irshad and would be drawn. At this point the individual tasks were starting to be worked on as other group tasks had been completed.
+
+
 
 
