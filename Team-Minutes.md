@@ -62,7 +62,7 @@ For the next meeting, conceptualisation should be completed and more writing tas
 The members present were Loki, Isaac and Ana
 
 ## Apologies
-Apologies from Michael and Irshad for not being present
+Apologies from Michael and Irshad for not being present. In the previous week, the Moscow table was incorrectly entered and in response to this was completely erased and re entered by Loki and Irshad later that day.
 
 ## Matters of current meeting
 The members who were present at this meeting were taught about applications like Marvel and using Adobe Illustrate. These prototype tools could be used for the website side of the project as the group had the idea to create a website to supplement the videos that will be created; the idea being that after the videos are done, the website will come up and tell the user more about suicide prevention and other relevant information.
