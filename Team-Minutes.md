@@ -9,7 +9,7 @@ In this meeting the team were trying to figure out what the projects focus shoul
 
 ## Venue for next meeting
 At this moment the members decided to keep the idea in mind, since it was a viable idea, but allowed a week to contemplate on these ideas. 
-
+(**Isaac Serunkuma**)
 # Minutes for 4/10/2019
 
 ## Who was present
@@ -20,6 +20,7 @@ In this meeting, the global warming idea was talked about again and more ideas a
 
 ## Venue for next meeting
 In the next meeting more ideas would be suggested in how to make the idea better.
+(**Isaac Serunkuma**)
 
 # 11/10/2019
 ## Members present
@@ -30,6 +31,7 @@ The members decided on the roles we would be taking and the way we would do the 
 
 ## Venue for next meeting:
 Pre visualisation should be thought of more and a Gantt chart should be made, dates solidified and the project should start to come together.
+(**Isaac Serunkuma**)
 
 # Minutes for 18/10/2019
 ## Who was present
@@ -43,8 +45,9 @@ We discussed what pre-production tasks to assign to each other, what dates each 
 
 ## Venue for next meeting
 For the next meeting, conceptualisation should be almost done. More planning should be done and finalising the main idea.
+(**Isaac Serunkuma**)
 
-# Minutes for 25/10/2109
+# Minutes for 25/10/2019
 ## Members present
 The members present were: Isaac, Irshad, Anna and Loki. 
 
@@ -56,6 +59,7 @@ This week, the group focused on what is required of our product. We did a Moscow
 
 ## Venue for next meeting
 For the next meeting, conceptualisation should be completed and more writing tasks will be given out. The main idea is now clear, it is all about putting it into action
+(**Isaac Serunkuma**)
 
 # Minutes for 1/11/2019
 ## Members present
@@ -69,6 +73,7 @@ The members who were present at this meeting were taught about applications like
 
 ## Venue for next meeting
 Create prototypes/wire-frames for websites and have alternative prototypes for the websites.
+(**Isaac Serunkuma**)
 
 # Minutes for 15/11/2019
 ## Who was present
@@ -82,6 +87,7 @@ In this meeting, it was suggested by Irshad that we should find a way to make th
 
 ## Venue for next meeting
 All work should start to be pulled together and heuristic evaluations should be considered with the work being done.
+(**Isaac Serunkuma**)
 
 # Minutes for 22/11/2019
 ## Who was present
@@ -92,6 +98,7 @@ Apologies for Michael and Ana not being able to attend.
 
 ## Minutes of Current meeting
 In this meeting, the branching narratives were finished and our pre-production tasks were scrutinised. Concept arts would also be discussed and utilised for later use. These tasks would be undertaken by Irshad and would be drawn. At this point the individual tasks were starting to be worked on as other group tasks had been completed.
+(**Isaac Serunkuma**)
 
 
 
