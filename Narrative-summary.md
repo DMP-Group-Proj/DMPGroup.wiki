@@ -19,3 +19,5 @@ Then he wakes up, eyes wide and exasperated, he looks around his room for a mome
 * Searches for James
 * Finds James dead among the people gathered around
 * Wakes up and realises he’s 10 day into the past
+
+(**Isaac Serunkuma**)
