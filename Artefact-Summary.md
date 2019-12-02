@@ -18,4 +18,5 @@ The player watches videos as the main character;
 The player can choose between two options and have the control on the story line;
 This artefact is about a suicide and it's prevention;
 Additional information about suicide, mental illnesses and help will be on the website;
+(**Isaac Serunkuma**)
 
