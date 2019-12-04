@@ -30,5 +30,13 @@ Please list below your functional and non-functional requirements. You must also
 | ------------- | ------------- |
 | User navigation (unity / website portal) (F) | Content Cell  |
 | Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
+
 
 
