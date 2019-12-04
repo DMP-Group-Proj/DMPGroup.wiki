@@ -26,9 +26,9 @@ Please list below your functional and non-functional requirements. You must also
 |13.	|	                                                                                                      |
 |14.	|	                                                                                                      |
 
-| Requirements  | Priorities (MoSCoW |
+| Requirements  | Priorities (MoSCoW) |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| User navigation (unity / website portal) (F) | Content Cell  |
+| Configure settings (audio, text size, playback speed) (F)  | Content Cell  |
 
 
