@@ -1,3 +1,3 @@
 **_By Isaac Serunkuma_**
 
-https://app.teamweek.com/#timeline/503800/projects/2029783?zoom=month
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/DMP%20Group%20Work%20Term%201.JPG)
