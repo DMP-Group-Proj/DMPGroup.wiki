@@ -22,7 +22,7 @@ Please list below your functional and non-functional requirements. You must also
 | Menu screen (F) | M  |
 | Buttons to work on screen (F) | Content Cell  |
 | Ability to save & load the game (F) | C |
-| Ability to load a score table (F) | S |
+| Ability to load a score table (F) | C |
 
 
 
