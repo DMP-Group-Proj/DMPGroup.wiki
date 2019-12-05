@@ -26,7 +26,7 @@ Please list below your functional and non-functional requirements. You must also
 | Giving feedback via visual and sound effects (F) | M |
 | Online multiplayer (F) | W |
 | Three different endings (F) | M |
-
+| USer can quit the application at any time (F) | M |
 
 
 
