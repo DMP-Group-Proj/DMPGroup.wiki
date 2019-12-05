@@ -17,10 +17,15 @@ Please list below your functional and non-functional requirements. You must also
 | Ability to stream / download application (NF) | M |
 | Application scalability (NF) | S |
 | Optimisation (minimum / maximum system requirements) (NF)  | M |
-| Warnings for then sensitive subject (NF) | M |
+| Warnings for the sensitive subject (NF) | M |
 | Title Page (NF) | M |
 | Menu screen (F) | M  |
 | Buttons to work on screen (F) | Content Cell  |
+| Ability to save & load the game (F) | C |
+| Ability to load a score table (F) | S |
+
+
+
 
 
 
