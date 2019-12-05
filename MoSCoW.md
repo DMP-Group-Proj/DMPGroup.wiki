@@ -19,8 +19,8 @@ Please list below your functional and non-functional requirements. You must also
 | Optimisation (minimum / maximum system requirements) (NF)  | M |
 | Warnings for then sensitive subject (NF) | M |
 | Title Page (NF) | M |
-| Menu screen | M  |
-| Buttons to work on screen | Content Cell  |
+| Menu screen (F) | M  |
+| Buttons to work on screen (F) | Content Cell  |
 
 
 
