@@ -20,7 +20,7 @@ Please list below your functional and non-functional requirements. You must also
 | Warnings for the sensitive subject (NF) | M |
 | Title Page (NF) | M |
 | Menu screen (F) | M  |
-| Buttons to work on screen (F) | Content Cell  |
+| Buttons to work on screen (F) | M  |
 | Ability to save & load the game (F) | C |
 | Ability to load a score table (F) | C |
 
