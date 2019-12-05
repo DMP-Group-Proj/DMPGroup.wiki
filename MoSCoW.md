@@ -23,6 +23,10 @@ Please list below your functional and non-functional requirements. You must also
 | Buttons to work on screen (F) | M  |
 | Ability to save & load the game (F) | C |
 | Ability to load a score table (F) | C |
+| Giving feedback via visual and sound effects (F) | M |
+| Online multiplayer (F) | W |
+| Three different endings (F) | M |
+
 
 
 
