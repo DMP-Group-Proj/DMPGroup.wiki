@@ -1,4 +1,4 @@
-**_ Prototype By Loki Stewart_**
+**_Prototype By Loki Stewart_**
 
 
 **_Low resolution assets provided by the team_**
