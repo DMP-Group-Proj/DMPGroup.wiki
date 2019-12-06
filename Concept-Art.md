@@ -5,3 +5,5 @@
 ![Player and James becomes friends](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/berniukai.png?raw=true)
 
 ![The main character James](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/character%20illustration.png?raw=true)
+
+![James Room](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/room.png?raw=true)
