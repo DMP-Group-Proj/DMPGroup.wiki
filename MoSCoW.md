@@ -1,4 +1,4 @@
-**_By Loki Stewart and Irshad Razzaq Shafi St.Hilaire_**
+**_By all members of the team_**
 
 Concept Requirements
 
