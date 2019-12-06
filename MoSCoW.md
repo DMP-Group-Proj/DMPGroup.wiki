@@ -28,6 +28,7 @@ Please list below your functional and non-functional requirements. You must also
 | Three different endings (F) | M |
 | User can quit the application at any time (F) | M |
 | Loading screen to let the user know the game is processing (F)| M |
+| Warning message for people with epilepsy (F) | M |
 
 
 
