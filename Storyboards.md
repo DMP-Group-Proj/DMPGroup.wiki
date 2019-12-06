@@ -2,7 +2,7 @@ Storyboards for 3 branching narratives:
 
 FAILING TO SAVE JAMES:
 
-![Unsuccessful attempt to save James Part 1](Storyboard_ANA_1.png)
+![Unsuccessful attempt to save James ](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Storyboard_LOKI_2.png?raw=true)
 
 ![Unsuccessful attempt to save James Part 2](Storyboard_ANA_2.png)
 
