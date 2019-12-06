@@ -17,7 +17,7 @@ SAVING JAMES:
 
 ![Saving James Part 2](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Storyboard_IKE_2.png?raw=true)
 
-JAMES SUICIDE:
+JAMES COMMITS SUICIDE:
 
 ![James suicide Part 1 ](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Storyboard_LOKI_1.png?raw=true)
 ![James suicide Part 2](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Storyboard_LOKI_2.png?raw=true)
