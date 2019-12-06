@@ -1,3 +1,5 @@
+**_By Ana Lentockina_**
+
 ![Colour Palette](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/paletedmp.PNG?raw=true)
 
 The main colours are following blue, grey, purple and yellow.  
