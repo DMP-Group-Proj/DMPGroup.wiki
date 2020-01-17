@@ -1,3 +1,3 @@
 **_By Isaac Serunkuma_**
 
-[Location Release form for areas that need permission to film on](https://drive.google.com/drive/folders/1qdKwYKiVDcrtGxc6UOaH2hXmr_ScbNhz)
+[Location Release forms](https://docs.google.com/document/d/1RjKwouqVT3JCA2h4fLMGIZ6THMjJ4qQU/edit)
