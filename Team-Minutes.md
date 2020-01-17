@@ -100,6 +100,49 @@ Apologies for Michael and Ana not being able to attend.
 In this meeting, the branching narratives were finished and our pre-production tasks were scrutinised. Concept arts would also be discussed and utilised for later use. These tasks would be undertaken by Irshad and would be drawn. At this point the individual tasks were starting to be worked on as other group tasks had been completed.
 (**Isaac Serunkuma**)
 
+# TERM 2 MINUTES
 
+# Minutes for 17/01/2020
+## Who was present
+The members present for this day were Isaac, Loki, Irshad and Ana.
 
+## Apologies
+Michael was not present and some of the scripts have not been finished due to the complexity of how the story will be told.
+
+## Minutes of current meeting
+During the Christmas break, there were tasks that were completed to help the team hit the ground running when the second term commenced. The tasks completed were the Location and Actor release forms and a website. When the present members gathered, they were told to create a SCRUM style sprint sheet with a product backlog that contains requirements and tasks to be completed. Each week must also have a scrum master. This week's scrum master was Ana and this sprint goes as follows:
+Tasks set for the Sprint (Sprint Backlog):
+
+• User Interface Design (Visual):
+
+o Warnings for the sensitive subject;
+
+o Warning message for people with epilepsy;
+
+o Title Page;
+
+o Giving feedback via visual effects;
+
+• User Interface Design (Functionality):
+
+o User navigation (Unity);
+
+o User input via mouse control;
+
+o Menu system (ability to pause, configure settings on the go, exit to main menu/ quit the app);
+
+o Menu Screen after title screen;
+
+o Buttons to work on screen;
+
+o Giving feedback via visual effects;
+
+• Filming:
+
+o Collect all required inventory;
+
+o Finish the script. It must have three different endings;
+
+## Venue for next meeting
+Consequently, this first sprint is what must be completed by the week of the 24th. Filming must also commence on the 23rd so that the process can go along smoothly and according to plan. The members will appoint a new Scrum Master next week. An analysis will also be updated on how this first sprint went.
 
