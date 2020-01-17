@@ -1,6 +1,9 @@
 **Sprint:** 1 (weeks 2.1, 2.2)
+
 **Dates:** 01/17- 01/24
+
 **Scrum Master:** Ana Lentockina
+
 **Tasks set for the Sprint (Sprint Backlog)**:
 
 **•	User Interface Design (Visual):** 
