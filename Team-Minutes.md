@@ -144,5 +144,15 @@ o Collect all required inventory;
 o Finish the script. It must have three different endings;
 
 ## Venue for next meeting
-Consequently, this first sprint is what must be completed by the week of the 24th. Filming must also commence on the 23rd so that the process can go along smoothly and according to plan. The members will appoint a new Scrum Master next week. An analysis will also be updated on how this first sprint went.
+Consequently, this first sprint is what must be completed by the week of the 31st. Filming must also commence on the 23rd so that the process can go along smoothly and according to plan. The members will appoint a new Scrum Master on the week of the 31st. An analysis will also be updated on how this first sprint went.
+
+# Minutes for 24/01/2020
+## Who was present
+The members present were Ana, Isaac, Loki and Irshad
+## Apologies
+Michael was unwell and could not attend this session
+## Minutes of previous meeting
+In the previous meeting 
+
+
 
