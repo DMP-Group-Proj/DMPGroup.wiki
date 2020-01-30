@@ -149,10 +149,15 @@ Consequently, this first sprint is what must be completed by the week of the 31s
 # Minutes for 24/01/2020
 ## Who was present
 The members present were Ana, Isaac, Loki and Irshad
+
 ## Apologies
 Michael was unwell and could not attend this session
+
 ## Minutes of previous meeting
-In the previous meeting 
+In the previous meeting the scrum backlog was created for the weeks leading up til the 31st of January. The tasks were plentiful but mainly consisted of getting the Unity project working to a basic level, creating the design got the unity project, creating the scripts for the film and commencing the actual film. The tasks have been started to but some complications have arisen. The scripts became more complicated than initially perceived because Irshad realised with the branching narratives it became clear that more scripts would be needed. A plan was devised to create the unity project from existing projects. This plan was generally accepted and was being developed by Loki. The designs for the unity project were given no attention however. Additionally, filming was supposed to commence on the 23rd but due to unforeseen circumstances brought up by Ana, filming was delayed till the following week.
+
+## Venue for the next meeting
+Since this sprint lasts for 2 weeks, the main plan is to have the unity project done to a basic level, complete more of the scripts and get started on designs for the unity project. The filming hopefully will commence in this week. 
 
 
 
