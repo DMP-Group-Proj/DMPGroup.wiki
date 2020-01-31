@@ -1,6 +1,6 @@
 **_By Isaac Serunkuma_**
 
-# Minutes for 27/09/3019
+# Minutes for 27/09/2019
 ## The team is formed
 In the first week of this digital media project, the group was formed. The group consisted of Isaac, Ana, Irshad, Loki and Michael.
 
