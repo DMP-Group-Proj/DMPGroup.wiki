@@ -154,10 +154,44 @@ The members present were Ana, Isaac, Loki and Irshad
 Michael was unwell and could not attend this session
 
 ## Minutes of previous meeting
-In the previous meeting the scrum backlog was created for the weeks leading up til the 31st of January. The tasks were plentiful but mainly consisted of getting the Unity project working to a basic level, creating the design got the unity project, creating the scripts for the film and commencing the actual film. The tasks have been started to but some complications have arisen. The scripts became more complicated than initially perceived because Irshad realised with the branching narratives it became clear that more scripts would be needed. A plan was devised to create the unity project from existing projects. This plan was generally accepted and was being developed by Loki. The designs for the unity project were given no attention however. Additionally, filming was supposed to commence on the 23rd but due to unforeseen circumstances brought up by Ana, filming was delayed till the following week.
+In the previous meeting the scrum backlog was created for the weeks leading up til the 31st of January. The tasks were plentiful but mainly consisted of getting the Unity project working to a basic level, creating the design got the unity project, creating the scripts for the film and commencing the actual film. 
+
+## Matters of current meeting
+The tasks have been started to but some complications have arisen. The scripts became more complicated than initially perceived because Irshad realised with the branching narratives it became clear that more scripts would be needed. A plan was devised to create the unity project from existing projects. This plan was generally accepted and was being developed by Loki. The designs for the unity project were given no attention however. Additionally, filming was supposed to commence on the 23rd but due to unforeseen circumstances brought up by Ana, filming was delayed till the following week.
 
 ## Venue for the next meeting
 Since this sprint lasts for 2 weeks, the main plan is to have the unity project done to a basic level, complete more of the scripts and get started on designs for the unity project. The filming hopefully will commence in this week. 
 
+# Minutes for 31/01/2020
 
+## Who was present
+The members present were Isaac, Loki, Ana and Irshad
 
+## Apologies
+Apologies from Micheal for not being present
+
+## Minutes of previous meeting
+In the previous meeting, it seen that work had been started but had a long way to go in terms of app development, script writing and filming. The group was asked to present their what they had in a short presentation. The group showed off the prototype website, some of the scripts and the general concept for the project. After this more planning was put in for the second week of the sprint. The tasks were reassigned with the intention of finishing them to a basic level or have good progress on them. 
+
+## Matters of current meeting
+This week the unity scene has been completed to a basic level. There are title screens, menu screens, scene switchers in effect and the User Interface (UI) have also been completed. Problems did arise with the filming however. The camera set up was incorrect, storage was an issue on the SD card as it only allowed 15 seconds of footage at a time. It was at this point where it was decided that filming would be better with a GoPro and filmed at different places. The style of filming and how the story would be scripted was finalised. Loki was appointed the new Scrum master. The new product backlog goes as follows:
+
+• Ability to stream / download application
+
+• Giving feedback via sound effects
+
+• Film all footage / scenes
+
+• Have the menu paths fleshed (include warnings for visual and emotional impact, etc.)
+
+• Complete website production
+
+• Implement various options in the options menu (volume, brightness, etc.)
+
+• Gather all inventory.
+
+• Have a viable beta version
+This sprint will be finished on the 14th of February
+
+## Venue for next Meeting
+The sprint for next week will be to have majority of filming done by next week and have a beta version of the project ready to present. This means building upon what has been done in Unity project and of course making more of the filming.
