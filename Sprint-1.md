@@ -38,7 +38,7 @@ o	Collect all required inventory;
 
 o	Finish the script. It must have three different endings;
 
-******Sprint Review: ******
+**Sprint Review:**
 
 All tasks set for visual and functionality aspects of the unity/website project were completed  made due to not being able to acquire all of the necessary inventory (cameras, SD cards). Attempts were made, but these issues caused delays on the filming, which means these tasks will be pushed into the next sprint backlog in addition to further development tasks being added into the backlog. 
 
