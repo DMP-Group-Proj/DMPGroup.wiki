@@ -38,3 +38,13 @@ o	Collect all required inventory;
 
 o	Finish the script. It must have three different endings;
 
+Sprint Review: 
+
+All tasks set for visual and functionality aspects of the unity/website project were completed  made due to not being able to acquire all of the necessary inventory (cameras, SD cards). Attempts were made, but these issues caused delays on the filming, which means these tasks will be pushed into the next sprint backlog in addition to further development tasks being added into the backlog. 
+
+The tasks completed for visuals and functionality were completed in order to have them present in the unity application, and will be continued to be worked upon, increasing the quality of the application as it progresses out of its beta version.
+within the allocated time, though for the filming portion of the project, little to no progress was 
+
+
+
+
