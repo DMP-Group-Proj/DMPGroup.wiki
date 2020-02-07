@@ -5,3 +5,5 @@ Please create a new page and upload your respective files.
 This github is needed to show how much we each have contributed to the overall project. we will be graded based on our contributions.
 
 Website: https://analentockina.wixsite.com/thechoice
+
+Beta walkthrough: https://youtu.be/oc9lGM0JchM
