@@ -195,3 +195,17 @@ This sprint will be finished on the 14th of February
 
 ## Venue for next Meeting
 The sprint for next week will be to have majority of filming done by next week and have a beta version of the project ready to present. This means building upon what has been done in Unity project and of course making more of the filming.
+
+# Minutes for 7/02/2020
+
+## Who was present
+The members present were Isaac, Loki, Irshad and Ana
+
+## Apologies
+Michael for not being able to attend
+
+## Minutes of previous meeting
+In the previous meeting, Loki was appointed as Scrum Master and various tasks were set out for completion with focus being aimed at finalising the website, filming a large majority of the footage and getting a beta version of the application ready.
+
+## Minutes of Current meeting
+In this week a lot of what was set out to be completed 
