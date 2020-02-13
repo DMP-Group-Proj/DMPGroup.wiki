@@ -208,4 +208,23 @@ Michael for not being able to attend
 In the previous meeting, Loki was appointed as Scrum Master and various tasks were set out for completion with focus being aimed at finalising the website, filming a large majority of the footage and getting a beta version of the application ready.
 
 ## Minutes of Current meeting
-In this week a lot of what was set out to be completed 
+In this week a lot of what was set out to be completed as a beta version was to be submitted at the end of this day. The following tasks were completed: sufficient footage for filming was created and supplied, the website was updated to have house the game in the web browser and links to other resources for users looking for help. Finally, the application was updated so that video would play when the user starts the game. This good start has put the group in a position where they need to carry on with development of everything to bring the standard of the work up to a presentable version.
+
+## Venue for Next Meeting
+For the next week the problems to be sorted are the resolution of the game on the website so the user can see the options, updating the application to make each option functional and to have the filming to be nearing completion so that the footage can be edited and implemented into the application.
+
+# Minutes for 14/02/2020
+
+## Members present
+
+
+## Apologies
+
+
+## Minutes of Previous Meeting
+
+
+## Minutes of Current Meeting
+
+
+## Venue For Next Meeting
