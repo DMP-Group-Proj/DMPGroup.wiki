@@ -216,15 +216,32 @@ For the next week the problems to be sorted are the resolution of the game on th
 # Minutes for 14/02/2020
 
 ## Members present
-
+All members were present
 
 ## Apologies
-
+No apologies from any members
 
 ## Minutes of Previous Meeting
-
+In the previous meeting, any footage that was created and all other assets were pulled together to present for a beta version. Aspects like the website and the application were working well and only had a few resolvable problems to clean up. In the meantime, more footage had to be created in order for the application to progress and become better. This would also give editors footage to work with. 
 
 ## Minutes of Current Meeting
+The second sprint has concluded and unfortunately, not as many tasks have been completed. The filming is still outstanding, there were various aspects of the application like options and sound feedback that were missing and not where the project needed to be. However, the website was majorly fleshed out and in a good place. This was possibly the best aspect. Loki's time as Scrum master has finished and Isaac was appointed as the new scrum master. The sprint backlog goes as follows:
+• Continue filming footage/ scenes
 
+• Add final bits of detail to the website so it is fully complete
+
+• Implement pause menu
+
+• Add an epilepsy warning for the user to acknowledge
+
+• Add a warning screen that the user must acknowledge
+
+• Continue to flesh out menu paths
+
+• Have first script completed
+
+• Begin and make good progress on second script.
+Fortunately, plans have been put in place for filming and tasks are already being completed for this current sprint so more of the tasks will be done this time around. Loki has also mentioned he will not be present the next week but has assured that his tasks will be completed.
 
 ## Venue For Next Meeting
+For next week, the aim will be to complete most of the tasks in the backlog and to have a better version of the website and the application ready. Footage should be ready to edit soon and will be implemented into the application.
