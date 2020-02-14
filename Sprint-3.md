@@ -1,3 +1,5 @@
+Sprint: 3
+
  Dates: 14/02/2020 – 28/02/2020
 
  Scrum Master: Isaac Serunkuma
