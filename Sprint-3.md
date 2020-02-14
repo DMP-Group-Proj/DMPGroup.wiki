@@ -4,7 +4,7 @@ Sprint: 3
 
  Scrum Master: Isaac Serunkuma
 
- Tasks set for the Sprint (Sprint Backlog):
+### Tasks set for the Sprint (Sprint Backlog):
 
 •	Continue filming footage/ scenes
 
