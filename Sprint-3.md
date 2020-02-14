@@ -1,6 +1,7 @@
  Dates: 14/02/2020 – 28/02/2020
 
  Scrum Master: Isaac Serunkuma
+
  Tasks set for the Sprint (Sprint Backlog):
 
 •	Continue filming footage/ scenes
