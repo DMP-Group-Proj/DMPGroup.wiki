@@ -245,3 +245,20 @@ Fortunately, plans have been put in place for filming and tasks are already bein
 
 ## Venue For Next Meeting
 For next week, the aim will be to complete most of the tasks in the backlog and to have a better version of the website and the application ready. Footage should be ready to edit soon and will be implemented into the application.
+
+# Meeting for 21/02/2020
+
+## Members Present
+Isaac and Irshad were present in this meeting
+
+## Apologies
+Loki last week said he was going to be absent this week, however he has provided work to make up for his absence. Ana and Michael were also not in. There have been problems with the unity project; namely the collaborate function is preventing Michael from editing anything on the unity project and thus cannot do anything. Ana in her absence was able to rehash the website.
+
+## Minutes of previous meeting
+In the previous meeting, Isaac was appointed scrum master and the sprint backlog was issued to the group with the intentions of fleshing out what has been made in both application and website. Filming was scheduled to continue and t get most of the scenes done. 
+
+## Minutes of current meeting
+Isaac and Irshad reached out to see what had and had not been completed. They both knew that Loki had already done the warning screens ahead of his absence. Isaac and Irshad recorded a scene. Isaac had edited the footage that the group had for the waking up scene. Additionally, Ana had updated the website and gave it a different look to match the theme They also knew Michael could not have done work because collaborate was not working. Further steps will be taken to make sure that both Loki and Michael can work on the project.
+
+## Venue for next meeting
+The main plan would be to work through the sprint backlog and get as many tasks done as possible. There may be a chance that we will not meet on the week on the 28th as this is Skills week (reading week) for the group. The group will hopefully complete what is expected of them. Isaac and Irshad will continue on filming and hopefully the Unity problem will get sorted.
