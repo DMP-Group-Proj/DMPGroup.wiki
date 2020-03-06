@@ -262,3 +262,14 @@ Isaac and Irshad reached out to see what had and had not been completed. They bo
 
 ## Venue for next meeting
 The main plan would be to work through the sprint backlog and get as many tasks done as possible. There may be a chance that we will not meet on the week on the 28th as this is Skills week (reading week) for the group. The group will hopefully complete what is expected of them. Isaac and Irshad will continue on filming and hopefully the Unity problem will get sorted.
+
+# Minutes for 06/03/2020
+
+## Members Present
+
+## Apologies
+
+## Minutes of Previous meeting
+
+## Minutes of Current meeting
+
