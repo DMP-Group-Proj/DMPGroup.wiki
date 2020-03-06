@@ -258,7 +258,7 @@ Loki last week said he was going to be absent this week, however he has provided
 In the previous meeting, Isaac was appointed scrum master and the sprint backlog was issued to the group with the intentions of fleshing out what has been made in both application and website. Filming was scheduled to continue and t get most of the scenes done. 
 
 ## Minutes of current meeting
-Isaac and Irshad reached out to see what had and had not been completed. They both knew that Loki had already done the warning screens ahead of his absence. Isaac and Irshad recorded a scene. Isaac had edited the footage that the group had for the waking up scene. Additionally, Ana had updated the website and gave it a different look to match the theme They also knew Michael could not have done work because collaborate was not working. Further steps will be taken to make sure that both Loki and Michael can work on the project.
+Isaac and Irshad reached out to see what had and had not been completed. They both knew that Loki had already done the warning screens ahead of his absence. Isaac and Irshad recorded a scene. Isaac had edited the footage that the group had for the waking up scene. Additionally, Ana had updated the website and gave it a different look to match the theme They also knew Michael could not have done work because Unity collaborate was not working. Further steps will be taken to make sure that both Loki and Michael can work on the project.
 
 ## Venue for next meeting
 The main plan would be to work through the sprint backlog and get as many tasks done as possible. There may be a chance that we will not meet on the week on the 28th as this is Skills week (reading week) for the group. The group will hopefully complete what is expected of them. Isaac and Irshad will continue on filming and hopefully the Unity problem will get sorted.
@@ -266,10 +266,16 @@ The main plan would be to work through the sprint backlog and get as many tasks 
 # Minutes for 06/03/2020
 
 ## Members Present
+All members were present.
 
 ## Apologies
+The apologies come from Isaac as there was crucial footage that has not been edited as there he did it. 
 
 ## Minutes of Previous meeting
+In the previous meeting, few members were there but some work had been done. Some editing had been done for the scenes, the website had been updated and the warning screens had been implemented into Unity, however the collaborate function had issues. The were aims to have most of the work completed. There was no scheduled lecture in the following week so the group had two weeks to get whatever work that had been assigned to them done.
 
 ## Minutes of Current meeting
+In this week, the group came together to find out what had been completed. Isaac and Irshad had filmed more footage and Isaac had then edited that footage. Ana provided assets for the Unity application and did more to the website. Loki and Michael had gotten Unity collaborate working and continued to add assets from both Ana and Isaac. Things seemed okay until Loki pointed out multiple plot holes. Essentially, it did not make sense for the player to have a choice that leads to the same action. There was not enough repercussions for if the player chose poorly. This meant that more footage will have to be taken and more editing will be done. This does make the workload much higher but in turn this makes for a better product with more narrative choices that make sense. Isaac and Irshad will work hard to get those extra scenes in and Loki and Michael will implement the scenes when they are provided with them. Ana did significant work for the Landing and main menu screens and created assets.
 
+## Venue for next meeting
+The next meeting will be the submission of the artifact. All work will be completed and handed in on the 13th of March. A large amount of work is already being worked upon. The main aims are to completely finish filming, completely finish editing and complete the Unity application and make sure it works within the website. This along with any written work must be done within the next few days if the group wants to make sure that they have sufficient work to submit.
