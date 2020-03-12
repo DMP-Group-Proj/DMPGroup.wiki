@@ -12,6 +12,8 @@ Keeping up to date with each of the other team members progress on their respect
 
 My work on the Unity application consisted of building and pathing out the scenes in which the narrative will play in the application.
 
+Edited video content for the project (Game Trailer / Warning Screens)
+
 Developing mechanics for the Unity application as follows:
 
 Button functionality
