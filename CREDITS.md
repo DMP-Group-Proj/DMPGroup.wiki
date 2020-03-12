@@ -5,6 +5,7 @@
 ## Engineers/Developers
 
 Loki Stewart:
+
 My role in the team consisted of being the lead developer for the Unity portion of the artefact
  
 Keeping up to date with each of the other team members progress on their respective tasks and ensure they are on track with each of their respective roles meshing correctly. 
