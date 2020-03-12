@@ -16,10 +16,10 @@ Edited video content for the project (Game Trailer / Warning Screens)
 
 Developing mechanics for the Unity application as follows:
 
-Button functionality
-Video Player integration
-Unity Scene management 
-Build and Run functionality
-Canvas setup	
+Button functionality, 
+Video Player integration, 
+Unity Scene management, 
+Build and Run functionality, 
+Canvas setup.	
 
 ## Designers
