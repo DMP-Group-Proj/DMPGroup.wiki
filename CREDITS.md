@@ -4,7 +4,7 @@
 
 ## Engineers/Developers
 
-Loki Stewart:
+_**Loki Stewart:**_
 
 My role in the team consisted of being the lead developer for the Unity portion of the artefact
  
@@ -14,7 +14,7 @@ My work on the Unity application consisted of building and pathing out the scene
 
 Edited video content for the project (Game Trailer / Warning Screens)
 
-Developing mechanics for the Unity application as follows:
+**Developing mechanics for the Unity application as follows:**
 
 Button functionality within the application for user interaction.
  
