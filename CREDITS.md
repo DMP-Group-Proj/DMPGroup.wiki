@@ -22,7 +22,7 @@ Edited video content for the project (Game Trailer / Warning Screens / Beta Foot
 
 Button functionality within the application for user interaction.
  
-Video Player integration which waas used to present video content to the player as well as manipulating the footage using Unity.
+Video Player integration which was used to present video content to the player as well as manipulating the footage using Unity.
  
 Unity Scene management tasks such as categorizing each narrative branch and bridging them with the Unity scene index.
 
@@ -34,7 +34,7 @@ Canvas setup used throughout the application to present everything visually.
 
 **_Ana Lentockina_**
 
-My role as a designer was mostly related to the website development as it was fully developed by myself. There were 3 attempts to develop a final website (you can find the second version/BETA in Website section). After considering the given feedback and doing a research on the leading websites, the final version was developed. 
+My role as a designer was mostly related to the website development as it was fully developed by myself. There were 3 attempts to develop a final website (you can find the second version/BETA in Website section). After multiple tests, the given feedback was considered, a serious research on the leading websites in the market was done that lead to the final version. 
 
 I also provided assets for the application which are the following: title page, menu page, information & settings screens, buttons, and icons.
 
@@ -44,6 +44,6 @@ I advised the engineers about the design decisions such as positioning the butto
 
 **_Ana Lentockina_**
 
-I was one of the main representatives our team to authorities. My duties included dealing with other departments, as well as taking care of controlling the quality of the website and the application.
+I was one of the main representatives our team to authorities. My duties included dealing with other departments, as well as taking care of controlling the quality of the website and the application. 
 
 
