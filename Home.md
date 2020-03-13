@@ -6,4 +6,6 @@ This github is needed to show how much we each have contributed to the overall p
 
 Website: https://analentockina.wixsite.com/thechoice
 
+Download the game:
+
 Beta walkthrough: https://youtu.be/oc9lGM0JchM
