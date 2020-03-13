@@ -4,7 +4,7 @@ The following shows the user tests for our application don in the form of a ques
 
 ![](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Capture.PNG)
 
-https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Answers%20part%201.PNG
+https://raw.githubusercontent.com/DMP-Group-Proj/DMPGroup/master/Questionnaire%20Answers%20part%201.PNG
 
 https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Answers%20part%202.PNG
 
