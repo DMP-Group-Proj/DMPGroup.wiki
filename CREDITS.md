@@ -1,4 +1,4 @@
-# Contributions from the group
+# Individual Contributions from the group
 
 ## Artists
 
@@ -42,11 +42,9 @@ Trailer / background music source https://freesound.org/people/SoundFlakes/sound
 
 My main roles in this project were mainly the administrator, the actor and video editor. These tasks can be broken down as follows:
 
-I was the other main actor in this project. I play the role of “James”, the person contemplating suicide, and must act out multiple scenes where the player’s actions have impacts on the story.
+I oversaw editing all the footage we had created during filming. This process involved removing the sound, adding subtitles and compiling all the scenes together to make a cohesive story. 
 
-Finally, I oversaw editing all the footage we had created during filming. This process involved removing the sound, adding subtitles and compiling all the scenes together to make a cohesive story. 
-
-The application used to edit all the footage was Adobe Premiere Pro. This software was used as I have the most experience in this app and compared to After effects, this software works better for video editing.
+The application used to edit all the footage was Adobe Premiere Pro. This software was used as I have the most experience in this app and compared to After effects, this software works better for video editing. The editing came down to cropping off necessary parts of the clips used, adding subtitles to the clips for all of the clips that had people talking in them and adding the appropriate title cards wherever they were needed.
 
 
 ## Designers
@@ -88,6 +86,10 @@ I was responsible for the conception of the scripts which were used as a means o
 **_Irshad Razzaq Shafi St.Hilaire_**
 
 I served as an actor for the final production; this included being one of the two Main Characters (PLAYER), the person who makes the decisions as to whether he should save or disregard James as a whole and who interacts with the environment in which these characters exist.
+
+**_Isaac Serunkuma_**
+
+I was the other main actor in this project. I play the role of “James”, the person contemplating suicide, and must act out multiple scenes where the player’s actions have impacts on the story. Acting for this role mostly consisted of me looking as uninterested as possible, as this is how the character will be perceived. However, the feelings of depression and having suicidal tendencies did not come through the role as much as I had hoped as I did not want to go for stereotypes but could not fully engage in those emotions.
 
 ## Filming
 
