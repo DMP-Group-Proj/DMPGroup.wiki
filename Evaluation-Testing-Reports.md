@@ -10,10 +10,10 @@ https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Answers%2
 
 ## Questionnaire Evaluation
 
-The results form the questionnaire proved to be generally positive with some good, constructive feedback given that could better the project overall. The main positive points were the fact that the theme of suicide was executed well without offending anyone, the multiple choice endings were good addition and a first person perspective made the experience better. The participants also offered some good criticism. For example, the implementation of a  skip button for scenes that the player has already seen would be greatly needed; the text being consistent and remaining on screen for longer for those who struggle reading was another good suggestion. Overall, the feedback received proved to be helpful and if all these concerns would be taken into consideration, the product would be better for it. This feedback will be considered for future work.
+The results form the questionnaire proved to be generally positive with some good, constructive feedback given that could better the project overall. The main positive points were the fact that the theme of suicide was executed well without offending anyone, the multiple choice endings were good addition and a first person perspective made the experience better. The participants also offered some good criticism. For example, the implementation of a  skip button for scenes that the player has already seen would be greatly needed; the text being consistent and remaining on screen for longer for those who struggle reading was another good suggestion. Overall, the feedback received proved to be helpful and if all these concerns would be taken into consideration, the product would be better for it. This feedback will be considered for future  work.
 
 
-**WEBSITE TESTING AND EVALUATION**
+# **WEBSITE TESTING AND EVALUATION**
 
 **_Written by Ana Lentockina_**
 
