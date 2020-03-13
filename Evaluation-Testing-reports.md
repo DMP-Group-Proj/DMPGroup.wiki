@@ -2,7 +2,7 @@
 
 **WEBSITE TESTING AND EVALUATION**
 
-**_Created by Ana Lentockina_**
+**_Written by Ana Lentockina_**
 
 Website development required effort and attention to detail. Two unsuccessful versions of website were developed before I came up with the final version.
 
