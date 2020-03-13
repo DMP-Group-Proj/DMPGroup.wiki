@@ -1,1 +1,0 @@
-Title page and buttons which will be used in Beta version.
