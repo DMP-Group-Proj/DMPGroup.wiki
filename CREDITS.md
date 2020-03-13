@@ -32,6 +32,16 @@ Canvas setup used throughout the application to present everything visually.
 
 Trailer / background music source https://freesound.org/people/SoundFlakes/sounds/413732/
 
+**_Isaac Serunkuma_**
+My main roles in this project were mainly the administrator, the actor and video editor. These tasks can be broken down as follows:
+
+I was the other main actor in this project. I play the role of “James”, the person contemplating suicide, and must act out multiple scenes where the player’s actions have impacts on the story.
+
+Finally, I oversaw editing all the footage we had created during filming. This process involved removing the sound, adding subtitles and compiling all the scenes together to make a cohesive story. 
+
+The application used to edit all the footage was Adobe Premiere Pro. This software was used as I have the most experience in this app and compared to After effects, this software works better for video editing.
+
+
 ## Designers
 
 **_Ana Lentockina_**
@@ -54,4 +64,8 @@ Head of the presentation:
 * Distributed work so that everyone could make an input to the slides
 * Made sure that the presentation contains only the relevant information and the topics are ordained in a logical way
 * Ensured that the presentation is visually pleasing and that each member of the team provides visual evidence of their individual contribution. 
+
+**_Isaac Serunkuma_**
+The administration has been focused on maintaining team minutes, keeping track of documentation like release forms and Gantt Charts. The minutes mainly consist of compiling everything that the team has done at the end of the week and aims for future weeks. The Gantt chart was created before term 2 started but was not consistently kept to. This lead to other members of the group encouraging the group to get work. These were my main tasks for administration.
+
 
