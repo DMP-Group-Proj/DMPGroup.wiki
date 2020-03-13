@@ -33,6 +33,7 @@ Canvas setup used throughout the application to present everything visually.
 Trailer / background music source https://freesound.org/people/SoundFlakes/sounds/413732/
 
 **_Isaac Serunkuma_**
+
 My main roles in this project were mainly the administrator, the actor and video editor. These tasks can be broken down as follows:
 
 I was the other main actor in this project. I play the role of “James”, the person contemplating suicide, and must act out multiple scenes where the player’s actions have impacts on the story.
