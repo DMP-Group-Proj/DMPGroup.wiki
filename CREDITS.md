@@ -4,7 +4,7 @@
 
 **_Ana Lentockina_**
 
-I contributed as an artist by choosing suitable colours, fonts, sound and visual effects which were used in website and application development. 
+I contributed as an artist by choosing suitable colours, fonts, sound and visual effects which were used in the website and application development. 
 
 ## Engineers/Developers
 
@@ -34,7 +34,7 @@ Canvas setup used throughout the application to present everything visually.
 
 **_Ana Lentockina_**
 
-My role as a designer was mostly related to the website development as it was fully developed by myself. There were 3 attempts to develop a final website (you can find the second version/BETA in Website section). After multiple tests, the given feedback was considered, a serious research on the leading websites in the market was done that lead to the final version. 
+My role as a designer was mostly related to the website development as it was fully developed by myself. There were 3 attempts to develop a final website (you can find the second version/BETA in Website section). After multiple tests, the given feedback was considered, in depth research on the leading websites across the market was conducted that lead to the final version. 
 
 I also provided assets for the application which are the following: title page, menu page, information & settings screens, buttons, and icons.
 
