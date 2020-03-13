@@ -4,7 +4,8 @@
 
 The following shows the user tests for our application don in the form of a questionnaire. There were 5 participants who tested our application.
 
-![](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Capture.PNG)
+
+![](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20QUESTIONS.PNG)
 
 ![](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Answers%20part%201.PNG)
 
