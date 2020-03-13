@@ -6,12 +6,24 @@ The initial design for the **first version** of the artefact:
 
 **Title page layout:**
 
-
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/landing%20page%20layout.png)
 
 Assets used for the **final version** of the artefact:
 
 **Title page:**
 
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/TITLE_PAGE_BACKGROUND_720%20(1).png)
+
 **Menu page:**
 
-**Buttons:**
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/MENU_PAGE_WITHFONT.png)
+
+**Buttons & Icons:**
+
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Capture_2020_03_13_02_08_06_670.png)
+
+**Additional screens:**
+
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/CREDITS_PAGE.png)
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/INFORMATION_PAGE_720.png)
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/SEEK_ADVICE.png)
