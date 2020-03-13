@@ -72,9 +72,11 @@ _[JAMES turns around slowly before realising that its PLAYER, who takes a seat b
 
 [JAMES]: _[Shrugging slightly whilst he speaks]_ Everything’s fine honestly, no issues just the usual honestly.
 
-[PLAYER]: [Smiling, trying to hide his elation as well as possible]_ Glad to hear you’re doing good! Oh- don’t sweat all the questions—just making sure you’re fine! As a friend should!
+[PLAYER]: _[Smiling, trying to hide his elation as well as possible]_ Glad to hear you’re doing good! Oh- don’t sweat all the questions—just making sure you’re fine! As a friend should!
+
 **A few months later**
-[After this event the two slowly drew closer and closer, eventually growing to the point where they became the best of friends]
+
+_[After this event the two slowly drew closer and closer, eventually growing to the point where they became the best of friends]_
 
 ### Scene 4: The Final Act
 **Characters:**
