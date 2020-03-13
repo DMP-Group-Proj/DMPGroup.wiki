@@ -1,5 +1,11 @@
 # USER TEST: Questionnaire results
 
+The following shows the user tests for our application don in the form of a questionnaire. There were 5 participants who tested our application.
+
+![](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Capture.PNG)
+
+
+
 **WEBSITE TESTING AND EVALUATION**
 
 **_Written by Ana Lentockina_**
