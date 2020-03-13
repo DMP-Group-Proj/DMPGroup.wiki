@@ -40,10 +40,13 @@ I also provided assets for the application which are the following: title page, 
 
 I advised the engineers about the design decisions such as positioning the buttons, layouts of the pages, fonts, colours and etc.
 
+Created the base of Demo Slides (backgrounds, fonts, topics, animation, transitions). Was constantly editing and improving the slides so they meet all requirements, look professional, engaging and consistent.
+
 ## Managers
 
 **_Ana Lentockina_**
 
 I was one of the main representatives our team to authorities. My duties included dealing with other departments, as well as taking care of controlling the quality of the website and the application. 
 
+Head of the presentation. Distributed work so that everyone could make an input to the slides. 
 
