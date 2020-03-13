@@ -30,6 +30,8 @@ Build and Run settings callibrated for WebGL with Ana's guidance.
 
 Canvas setup used throughout the application to present everything visually.	
 
+Trailer / background music source https://freesound.org/people/SoundFlakes/sounds/413732/
+
 ## Designers
 
 **_Ana Lentockina_**
