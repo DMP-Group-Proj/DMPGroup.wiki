@@ -10,11 +10,11 @@ The initial design for the **first version** of the artefact:
 
 Assets used for the **final version** of the artefact:
 
-**Title page:**
+**Title page background:**
 
 ![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/TITLE_PAGE_BACKGROUND_720%20(1).png)
 
-**Menu page:**
+**Menu page background:**
 
 ![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/MENU_PAGE_WITHFONT.png)
 
