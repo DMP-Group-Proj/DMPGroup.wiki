@@ -6,6 +6,8 @@
 
 I contributed as an artist by choosing suitable colours, fonts, sound and visual effects which were used in the website and application development. 
 
+**___________________________________________________________________________________________________________**
+
 **_Irshad Razzaq Shafi St.Hilaire_**
 
 I contributed as an artist to the project by creating some concept art for the project which was used to help create a visualization for the filming.
