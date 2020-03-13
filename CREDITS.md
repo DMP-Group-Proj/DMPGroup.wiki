@@ -67,6 +67,7 @@ Head of the presentation:
 * Ensured that the presentation is visually pleasing and that each member of the team provides visual evidence of their individual contribution. 
 
 **_Isaac Serunkuma_**
+
 The administration has been focused on maintaining team minutes, keeping track of documentation like release forms and Gantt Charts. The minutes mainly consist of compiling everything that the team has done at the end of the week and aims for future weeks. The Gantt chart was created before term 2 started but was not consistently kept to. This lead to other members of the group encouraging the group to get work. These were my main tasks for administration.
 
 
