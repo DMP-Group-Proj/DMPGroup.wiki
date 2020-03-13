@@ -6,6 +6,10 @@
 
 I contributed as an artist by choosing suitable colours, fonts, sound and visual effects which were used in the website and application development. 
 
+**_Irshad Razzaq Shafi St.Hilaire_**
+
+I contributed as an artist to the project by creating some concept art for the project which was used to help create a visualization for the filming.
+
 ## Engineers/Developers
 
 _**Loki Stewart:**_
@@ -72,4 +76,28 @@ Head of the presentation:
 
 The administration has been focused on maintaining team minutes, keeping track of documentation like release forms and Gantt Charts. The minutes mainly consist of compiling everything that the team has done at the end of the week and aims for future weeks. The Gantt chart was created before term 2 started but was not consistently kept to. This lead to other members of the group encouraging the group to get work. These were my main tasks for administration.
 
+## Scriptwriting
+
+**_Irshad Razzaq Shafi St.Hilaire_**
+
+I was responsible for the conception of the scripts which were used as a means of creating the videos used in the game; this included creating paths in the narrative which flow in a cohesive manner, maintaining a degree of realism and accuracy to the subject matter at hand. 
+
+
+## Acting
+
+**_Irshad Razzaq Shafi St.Hilaire_**
+
+I served as an actor for the final production; this included being one of the two Main Characters (PLAYER), the person who makes the decisions as to whether he should save or disregard James as a whole and who interacts with the environment in which these characters exist.
+
+## Filming
+
+**_Irshad Razzaq Shafi St.Hilaire_**
+
+Through use of a GoPro Action Camera/Body Camera I captured the footage to use for our group project, I chose to use this method rather than using a normal DSLR or Film camera as it allows for a more interpersonal experience for the people who play the game, given it forces them to essentially act as part of the world with little to no knowledge on the outcome rather than an omnipotent spectator who can see everything that goes on; this way the audience are put in the shoes of the player.
+
+## Directing
+
+**_Irshad Razzaq Shafi St.Hilaire_**
+
+As I was the person who had written the script, I also had to use any visual ideas I had to direct James (Isaac) in a way which would make sense between the two of us and help to keep the narrative realistic and cohesive.
 
