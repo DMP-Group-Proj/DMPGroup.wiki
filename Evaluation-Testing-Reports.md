@@ -1,5 +1,7 @@
 # USER TEST: Questionnaire results
 
+**_Isaac Serunkuma_**
+
 The following shows the user tests for our application don in the form of a questionnaire. There were 5 participants who tested our application.
 
 ![](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Questionnaire%20Capture.PNG)
