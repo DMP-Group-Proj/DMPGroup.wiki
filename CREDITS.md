@@ -1,12 +1,18 @@
 # Individual Contributions from the group
 
 **_Ana Lentockina_**
+
 I contributed as an artist by choosing suitable colours, fonts, sound and visual effects which were used in the website and application development.
+
 My role as a designer was mostly related to the website development as it was fully developed by myself. There were 3 attempts to develop a final website (you can find the second version/BETA in Website section). After multiple tests, the given feedback was considered, in depth research on the leading websites across the market was conducted that lead to the final version.
+
 I also provided assets for the application which are the following: title page, menu page, information & settings screens, buttons, and icons.
+
 I advised the engineers about the design decisions such as positioning the buttons, layouts of the pages, fonts, colours and etc.
+
 Created the base of Demo Slides (backgrounds, fonts, topics, animation, transitions). Was constantly editing and improving the slides so they meet all requirements, look professional, engaging and consistent.
 I was one of the main representatives our team to authorities. My duties included dealing with other departments, as well as taking care of controlling the quality of the website and the application.
+
 Head of the presentation:
 •	Distributed work so that everyone could make an input to the slides
 •	Made sure that the presentation contains only the relevant information and the topics are ordained in a logical way
