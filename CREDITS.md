@@ -2,6 +2,10 @@
 
 ## Artists
 
+**_Ana Lentockina_**
+
+I contributed as an artist by choosing suitable colours, fonts, sound and visual effects which were used in website and application development. 
+
 ## Engineers/Developers
 
 _**Loki Stewart:**_
@@ -27,3 +31,19 @@ Build and Run settings callibrated for WebGL with Ana's guidance.
 Canvas setup used throughout the application to present everything visually.	
 
 ## Designers
+
+**_Ana Lentockina_**
+
+My role as a designer was mostly related to the website development as it was fully developed by myself. There were 3 attempts to develop a final website (you can find the second version/BETA in Website section). After considering the given feedback and doing a research on the leading websites, the final version was developed. 
+
+I also provided assets for the application which are the following: title page, menu page, information & settings screens, buttons, and icons.
+
+I advised the engineers about the design decisions such as positioning the buttons, layouts of the pages, fonts, colours and etc.
+
+## Managers
+
+**_Ana Lentockina_**
+
+I was one of the main representatives our team to authorities. My duties included dealing with other departments, as well as taking care of controlling the quality of the website and the application.
+
+
