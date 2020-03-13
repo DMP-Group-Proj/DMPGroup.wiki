@@ -11,6 +11,12 @@ I contributed as an artist by choosing suitable colours, fonts, sound and visual
 **_Irshad Razzaq Shafi St.Hilaire_**
 
 I contributed as an artist to the project by creating some concept art for the project which was used to help create a visualization for the filming.
+I served as an actor for the final production; this included being one of the two Main Characters (PLAYER), the person who makes the decisions as to whether he should save or disregard James as a whole and who interacts with the environment in which these characters exist.
+
+Through use of a GoPro Action Camera/Body Camera I captured the footage to use for our group project, I chose to use this method rather than using a normal DSLR or Film camera as it allows for a more interpersonal experience for the people who play the game, given it forces them to essentially act as part of the world with little to no knowledge on the outcome rather than an omnipotent spectator who can see everything that goes on; this way the audience are put in the shoes of the player.
+
+
+As I was the person who had written the script, I also had to use any visual ideas I had to direct James (Isaac) in a way which would make sense between the two of us and help to keep the narrative realistic and cohesive.
 
 ## Engineers/Developers
 
@@ -112,16 +118,3 @@ I served as an actor for the final production; this included being one of the tw
 **_Isaac Serunkuma_**
 
 I was the other main actor in this project. I play the role of “James”, the person contemplating suicide, and must act out multiple scenes where the player’s actions have impacts on the story. Acting for this role mostly consisted of me looking as uninterested as possible, as this is how the character will be perceived. However, the feelings of depression and having suicidal tendencies did not come through the role as much as I had hoped as I did not want to go for stereotypes but could not fully engage in those emotions.
-
-## Filming
-
-**_Irshad Razzaq Shafi St.Hilaire_**
-
-Through use of a GoPro Action Camera/Body Camera I captured the footage to use for our group project, I chose to use this method rather than using a normal DSLR or Film camera as it allows for a more interpersonal experience for the people who play the game, given it forces them to essentially act as part of the world with little to no knowledge on the outcome rather than an omnipotent spectator who can see everything that goes on; this way the audience are put in the shoes of the player.
-
-## Directing
-
-**_Irshad Razzaq Shafi St.Hilaire_**
-
-As I was the person who had written the script, I also had to use any visual ideas I had to direct James (Isaac) in a way which would make sense between the two of us and help to keep the narrative realistic and cohesive.
-
