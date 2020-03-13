@@ -46,6 +46,22 @@ I oversaw editing all the footage we had created during filming. This process in
 
 The application used to edit all the footage was Adobe Premiere Pro. This software was used as I have the most experience in this app and compared to After effects, this software works better for video editing. The editing came down to cropping off necessary parts of the clips used, adding subtitles to the clips for all of the clips that had people talking in them and adding the appropriate title cards wherever they were needed.
 
+**___________________________________________________________________________________________________________**
+
+**_Michael Martinez_**
+
+My role for this project was to develop and implement the UI and sound within the Unity application. 
+
+Have a consistent background soundtrack running throughout every scene. This was done by utilising a singleton which would cause the soundtrack to not be destroyed once a new scene is opened. 
+
+Included various sound effects throughout the application for user feedback. 
+
+Responsible for fading in buttons so that they appear at the right time during each video. This is one of the most important things to complete because each option should only be given to the player when the application asks for them.
+
+Lead sound engineer with Ana’s guidance. A soundtrack would play seamlessly in the background throughout every scene.
+
+Developed and designed the pause menu. The pause menu is a standard requirement for an application of this genre and also done for the players convenience.
+
 
 ## Designers
 
