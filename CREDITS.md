@@ -88,6 +88,8 @@ Head of the presentation:
 * Made sure that the presentation contains only the relevant information and the topics are ordained in a logical way
 * Ensured that the presentation is visually pleasing and that each member of the team provides visual evidence of their individual contribution. 
 
+**___________________________________________________________________________________________________________**
+
 **_Isaac Serunkuma_**
 
 The administration has been focused on maintaining team minutes, keeping track of documentation like release forms and Gantt Charts. The minutes mainly consist of compiling everything that the team has done at the end of the week and aims for future weeks. The Gantt chart was created before term 2 started but was not consistently kept to. This lead to other members of the group encouraging the group to get work. These were my main tasks for administration.
@@ -104,6 +106,7 @@ I was responsible for the conception of the scripts which were used as a means o
 **_Irshad Razzaq Shafi St.Hilaire_**
 
 I served as an actor for the final production; this included being one of the two Main Characters (PLAYER), the person who makes the decisions as to whether he should save or disregard James as a whole and who interacts with the environment in which these characters exist.
+
 
 **_Isaac Serunkuma_**
 
