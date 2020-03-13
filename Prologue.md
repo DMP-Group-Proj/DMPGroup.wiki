@@ -1,7 +1,5 @@
 **_By Irshad Razzaq Shafi St.Hilaire_**
 
-## Prologue
-
 The date is 20/02/2XXX; a cold and brazen day for the entirety of London, with mute tones enveloping all features of the urban environment; 
 A somber tone fills the air, a thick and almost veil is cast across the college room as the teacher speaks; eyes wide and mouths agape with subtle quivers of bottom lips.
 
