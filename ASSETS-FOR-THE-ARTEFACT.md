@@ -25,5 +25,4 @@ Assets used for the **final version** of the artefact:
 **Additional screens:**
 
 ![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/CREDITS_PAGE.png)
-![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/INFORMATION_PAGE_720.png)
 ![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/SEEK_ADVICE.png)
