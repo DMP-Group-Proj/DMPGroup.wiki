@@ -28,4 +28,5 @@ Assets used for the **final version** of the artefact:
 ![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/SEEK_ADVICE.png)
 
 **_Assets by Irshad Razzaq Shafi St.Hilaire_**
+![image](https://github.com/DMP-Group-Proj/DMPGroup/blob/master/Buttons_irshad.png)
 
