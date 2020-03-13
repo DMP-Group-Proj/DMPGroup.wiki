@@ -31,7 +31,7 @@ _[The buzzing stops and a loud yawn is heard on the other end of the line, follo
 
 [PLAYER]: _[In a frantic yet slowly calming manner]_   Are you okay-? Like, is everything fine at home and such? _[He asks before he continues with an onslaught of queries]_ You haven’t done anything stupid right? Hurt yourself? Been upset by somethi-
 
-[JAMES]: _[Now wide awake and barely able to process the amount of questions hurled in his direction]_ Woah-woah! Calm down, calm down for a minute- sheesh- _[slowly gathering himself with a deep breath]_ What’s up? What’s going on? You sound like you’re in a panic about something bro, and I have no clue what you’re worrying about…_ [He says in an almost too relaxed manner stretching a little with slight exhale and groan as he does so]_
+[JAMES]: _[Now wide awake and barely able to process the amount of questions hurled in his direction]_ Woah-woah! Calm down, calm down for a minute- sheesh- _[slowly gathering himself with a deep breath]_ What’s up? What’s going on? You sound like you’re in a panic about something bro, and I have no clue what you’re worrying about… _[He says in an almost too relaxed manner stretching a little with slight exhale and groan as he does so]_
 
 [PLAYER]: Are you one-hundred percent sure that you’re completely okay?-
 
@@ -52,7 +52,7 @@ Setting: Generic computer classroom, filled sparingly with other students and ol
 
 _[JAMES sits on his own in the classroom among the noisy and boisterous group of students, trying to remain focused completely on his work at hand; he remembers very little of the preceding morning in which PLAYER called JAMES enquiring about how he was feeling.]_
 
-[JAMES]: _[Blissfully tapping away at his keyboard and staring intently at the screen, headphones on, trying his hardest to maintain the diamond hard focus he has on completing his work] _
+[JAMES]: _[Blissfully tapping away at his keyboard and staring intently at the screen, headphones on, trying his hardest to maintain the diamond hard focus he has on completing his work]_
 
 _[PLAYER pushes open the door to the classroom slowly, peering around the room in a speed between urgent and relaxed; Trying to verify whether or not JAMES had come in today; he manages to spot his friend off in the corner and as he does, begins to walk towards him]_
 
@@ -141,13 +141,13 @@ _[JAMES sits on his own in the classroom among the noisy and boisterous group of
 
 [JAMES]: [Blissfully tapping away at his keyboard and staring intently at the screen, headphones on, trying his hardest to maintain the diamond hard focus he has on completing his work] 
 
-[PLAYER]:_ [Walking over to the door of the classroom, he sees JAMES sitting down in the classroom absorbed into his work; PLAYER reaches forth and grips the handle as if to open the door and enter the classroom but instead he changes his mind, thinking yet again, the nightmare was purely a nightmare.]_
+[PLAYER]: _[Walking over to the door of the classroom, he sees JAMES sitting down in the classroom absorbed into his work; PLAYER reaches forth and grips the handle as if to open the door and enter the classroom but instead he changes his mind, thinking yet again, the nightmare was purely a nightmare.]_
 
 **IF THE PLAYER CHOOSES TO ENTER**
 
-[PLAYER]:_ [Walks in and over to JAMES but remains standing, he reaches over to tap on his shoulder on an effort to get his attention]_
+[PLAYER]: _[Walks in and over to JAMES but remains standing, he reaches over to tap on his shoulder on an effort to get his attention]_
 
-[JAMES]: _[Turning from the sudden tap on the shoulder, he faces PLAYER and stares at him in a blank and uninterested manner] _
+[JAMES]: _[Turning from the sudden tap on the shoulder, he faces PLAYER and stares at him in a blank and uninterested manner]_
 
 [PLAYER]: What’re you up to James? _[he says, appearing upbeat as usual]_
 
