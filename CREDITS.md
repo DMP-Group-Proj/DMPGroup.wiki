@@ -107,6 +107,7 @@ I was responsible for the conception of the scripts which were used as a means o
 
 I served as an actor for the final production; this included being one of the two Main Characters (PLAYER), the person who makes the decisions as to whether he should save or disregard James as a whole and who interacts with the environment in which these characters exist.
 
+**___________________________________________________________________________________________________________**
 
 **_Isaac Serunkuma_**
 
