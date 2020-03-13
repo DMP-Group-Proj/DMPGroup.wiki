@@ -48,5 +48,8 @@ Created the base of Demo Slides (backgrounds, fonts, topics, animation, transiti
 
 I was one of the main representatives our team to authorities. My duties included dealing with other departments, as well as taking care of controlling the quality of the website and the application. 
 
-Head of the presentation. Distributed work so that everyone could make an input to the slides. 
+Head of the presentation:
+* Distributed work so that everyone could make an input to the slides
+* Made sure that the presentation contains only the relevant information and the topics are ordained in a logical way
+* Ensured that the presentation is visually pleasing and that each member of the team provides visual evidence of their individual contribution. 
 
