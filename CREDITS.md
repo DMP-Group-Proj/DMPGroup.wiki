@@ -32,7 +32,7 @@ Canvas setup used throughout the application to present everything visually.
 
 Trailer / background music source https://freesound.org/people/SoundFlakes/sounds/413732/
 
-**______________________________________________________________________________________________________________**
+**___________________________________________________________________________________________________________**
 
 **_Isaac Serunkuma_**
 
